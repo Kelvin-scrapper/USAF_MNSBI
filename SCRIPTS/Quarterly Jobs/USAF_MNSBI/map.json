@@ -1,0 +1,224 @@
+[
+  {
+    "code":        "MNSBI.EQUITIES.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Public Equity",
+    "source":      "asset_mix_level",
+    "row_key":     "Public Equity"
+  },
+  {
+    "code":        "MNSBI.DOMESTICEQUITIES.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Domestic Equity",
+    "source":      "public_equity_level",
+    "row_key":     "Domestic Equity"
+  },
+  {
+    "code":        "MNSBI.FOREIGNEQUITIES.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Public Equity, International Equity",
+    "source":      "public_equity_level",
+    "row_key":     "International Equity"
+  },
+  {
+    "code":        "MNSBI.GLOBALEQUITIES.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Global Equity",
+    "source":      "public_equity_level",
+    "row_key":     "Global Equity"
+  },
+  {
+    "code":        "MNSBI.BONDS.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Total Fixed Income",
+    "source":      "asset_mix_level",
+    "row_key":     "Total Fixed Income"
+  },
+  {
+    "code":        "MNSBI.GLOBALBONDS.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Core/Core Plus",
+    "source":      "fixed_income_level",
+    "row_key":     "Core/Core Plus"
+  },
+  {
+    "code":        "MNSBI.RETURNSEEKINGBONDS.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Return Seeking Fixed Income",
+    "source":      "fixed_income_level",
+    "row_key":     "Return Seeking Fixed Income"
+  },
+  {
+    "code":        "MNSBI.TREASURYPROTECTION.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Treasury Protection",
+    "source":      "fixed_income_level",
+    "row_key":     "Treasury Protection"
+  },
+  {
+    "code":        "MNSBI.BILLS.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Laddered Bond + Cash",
+    "source":      "fixed_income_level",
+    "row_key":     "Laddered Bond + Cash"
+  },
+  {
+    "code":        "MNSBI.ALTERNATIVES.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Private Markets - invested",
+    "source":      "asset_mix_level",
+    "row_key":     "Private Markets - Invested"
+  },
+  {
+    "code":        "MNSBI.TOTAL.LEVEL.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Total",
+    "source":      "asset_mix_level",
+    "row_key":     "TOTAL"
+  },
+  {
+    "code":        "MNSBI.EQUITIES.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Actual Allocation, Public Equity",
+    "source":      "asset_mix_actual",
+    "row_key":     "Public Equity"
+  },
+  {
+    "code":        "MNSBI.DOMESTICEQUITIES.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Actual Allocation, Domestic Equity",
+    "source":      "public_equity_actual",
+    "row_key":     "Domestic Equity"
+  },
+  {
+    "code":        "MNSBI.FOREIGNEQUITIES.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Actual Allocation, International Equity",
+    "source":      "public_equity_actual",
+    "row_key":     "International Equity"
+  },
+  {
+    "code":        "MNSBI.GLOBALEQUITIES.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Actual Allocation, Global Equity",
+    "source":      "public_equity_actual",
+    "row_key":     "Global Equity"
+  },
+  {
+    "code":        "MNSBI.BONDS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Actual Allocation, Total Fixed Income",
+    "source":      "asset_mix_actual",
+    "row_key":     "Total Fixed Income"
+  },
+  {
+    "code":        "MNSBI.GLOBALBONDS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Actual Allocation, Core/Core Plus",
+    "source":      "fixed_income_actual",
+    "row_key":     "Core/Core Plus"
+  },
+  {
+    "code":        "MNSBI.RETURNSEEKINGBONDS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Actual Allocation, Return Seeking Fixed Income",
+    "source":      "fixed_income_actual",
+    "row_key":     "Return Seeking Fixed Income"
+  },
+  {
+    "code":        "MNSBI.TREASURYPROTECTION.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Actual Allocation, Treasury Protection",
+    "source":      "fixed_income_actual",
+    "row_key":     "Treasury Protection"
+  },
+  {
+    "code":        "MNSBI.BILLS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Actual Allocation, Laddered Bond + Cash",
+    "source":      "fixed_income_actual",
+    "row_key":     "Laddered Bond + Cash"
+  },
+  {
+    "code":        "MNSBI.ALTERNATIVES.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Actual Allocation, Private Markets - invested",
+    "source":      "asset_mix_actual",
+    "row_key":     "Private Markets - Invested"
+  },
+  {
+    "code":        "MNSBI.PRIVATEEQUITY.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Private Markets Invested Allocation, Actual Allocation, Private Equity",
+    "source":      "private_markets_pct",
+    "row_key":     "Private Equity"
+  },
+  {
+    "code":        "MNSBI.PRIVATEDEBT.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Private Markets Invested Allocation, Actual Allocation, Private Credit",
+    "source":      "private_markets_pct",
+    "row_key":     "Private Credit"
+  },
+  {
+    "code":        "MNSBI.REALASSETS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Private Markets Invested Allocation, Actual Allocation, Real Assets",
+    "source":      "private_markets_pct",
+    "row_key":     "Real Assets"
+  },
+  {
+    "code":        "MNSBI.REALESTATE.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Private Markets Invested Allocation, Actual Allocation, Real Estate",
+    "source":      "private_markets_pct",
+    "row_key":     "Real Estate"
+  },
+  {
+    "code":        "MNSBI.DEPOSITS.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Actual Allocation, Private Markets - Uninvested",
+    "source":      "asset_mix_actual",
+    "row_key":     "Private Markets - Uninvested"
+  },
+  {
+    "code":        "MNSBI.TOTAL.ACTUALALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Actual Allocation, Total",
+    "source":      "asset_mix_actual",
+    "row_key":     "TOTAL"
+  },
+  {
+    "code":        "MNSBI.EQUITIES.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Target Allocation, Public Equity",
+    "source":      "asset_mix_policy",
+    "row_key":     "Public Equity"
+  },
+  {
+    "code":        "MNSBI.DOMESTICEQUITIES.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Target Allocation, Domestic Equity",
+    "source":      "public_equity_policy",
+    "row_key":     "Domestic Equity"
+  },
+  {
+    "code":        "MNSBI.FOREIGNEQUITIES.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Target Allocation, International Equity",
+    "source":      "public_equity_policy",
+    "row_key":     "International Equity"
+  },
+  {
+    "code":        "MNSBI.GLOBALEQUITIES.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Public Equity, Target Allocation, Global Equity",
+    "source":      "public_equity_policy",
+    "row_key":     "Global Equity"
+  },
+  {
+    "code":        "MNSBI.BONDS.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Target Allocation, Total Fixed Income",
+    "source":      "asset_mix_policy",
+    "row_key":     "Total Fixed Income"
+  },
+  {
+    "code":        "MNSBI.GLOBALBONDS.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Target Allocation, Core/Core Plus",
+    "source":      "fixed_income_policy",
+    "row_key":     "Core/Core Plus"
+  },
+  {
+    "code":        "MNSBI.RETURNSEEKINGBONDS.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Target Allocation, Return Seeking Fixed Income",
+    "source":      "fixed_income_policy",
+    "row_key":     "Return Seeking Fixed Income"
+  },
+  {
+    "code":        "MNSBI.TREASURYPROTECTION.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Target Allocation, Treasury Protection",
+    "source":      "fixed_income_policy",
+    "row_key":     "Treasury Protection"
+  },
+  {
+    "code":        "MNSBI.BILLS.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Total Fixed Income, Target Allocation, Laddered Bond + Cash",
+    "source":      "fixed_income_policy",
+    "row_key":     "Laddered Bond + Cash"
+  },
+  {
+    "code":        "MNSBI.ALTERNATIVES.TARGETALLOCATION.NONE.Q.1@MNSBI",
+    "description": "Asset Mix, Target Allocation, Private Markets - invested",
+    "source":      "static",
+    "value":       "NA"
+  }
+]
